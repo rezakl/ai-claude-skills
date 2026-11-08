@@ -64,7 +64,7 @@ def map_python(path: Path, show_imports: bool = False) -> list[str]:
     lines: list[str] = []
     mod_doc = _first_doc(tree)
     if mod_doc:
-        lines.append(f"  """{mod_doc.lstrip(' #')}"""")
+        lines.append(f'  """{mod_doc.lstrip(" #")}"""')
 
     if show_imports:
         imports = []
