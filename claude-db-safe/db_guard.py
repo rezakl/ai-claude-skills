@@ -5,8 +5,8 @@ import sys
 BLOCKED_PATTERNS = [
     (r"\bDROP\s+(?:TABLE|DATABASE|SCHEMA|INDEX)\b", "Destructive `DROP` statement blocked by claude-db-safe."),
     (r"\bTRUNCATE\s+TABLE\b", "Destructive `TRUNCATE TABLE` blocked by claude-db-safe."),
-    (r"\bDELETE\s+FROM\s+[a-zA-Z0-9_."`]+\s*(?:;|\Z)", "Unfiltered `DELETE FROM` without a `WHERE` clause is blocked by claude-db-safe."),
-    (r"\bUPDATE\s+[a-zA-Z0-9_."`]+\s+SET\b(?:(?!\bWHERE\b).)*$", "Unfiltered `UPDATE ... SET` without a `WHERE` clause is blocked by claude-db-safe."),
+    (r"\bDELETE\s+FROM\s+[a-zA-Z0-9_.\"`]+\s*(?:;|\Z)", "Unfiltered `DELETE FROM` without a `WHERE` clause is blocked by claude-db-safe."),
+    (r"\bUPDATE\s+[a-zA-Z0-9_.\"`]+\s+SET\b(?:(?!\bWHERE\b).)*$", "Unfiltered `UPDATE ... SET` without a `WHERE` clause is blocked by claude-db-safe."),
     (r"\bprisma\s+migrate\s+reset\b.*--force", "Forced database reset (`prisma migrate reset --force`) is blocked by claude-db-safe."),
     (r"\bmanage\.py\s+flush\b.*--no-input", "Unattended `manage.py flush --no-input` is blocked by claude-db-safe."),
 ]
