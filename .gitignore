@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# ffmpeg binaries (place your own in ffmpeg-image-editor/bin/)
+ffmpeg-image-editor/bin/ffmpeg
+ffmpeg-image-editor/bin/ffmpeg.exe
+ffmpeg-image-editor/bin/ffprobe
+ffmpeg-image-editor/bin/ffprobe.exe
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
